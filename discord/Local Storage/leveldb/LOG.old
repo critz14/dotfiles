@@ -1,0 +1,22 @@
+2026/03/15-20:07:48.959 fbb4 Reusing MANIFEST /home/critz/.config/discord/Local Storage/leveldb/MANIFEST-000001
+2026/03/15-20:07:48.962 fbb4 Recovering log #37
+2026/03/15-20:07:48.962 fbb4 Level-0 table #40: started
+2026/03/15-20:07:48.969 fbb4 Level-0 table #40: 32077 bytes OK
+2026/03/15-20:07:48.978 fbb4 Delete type=0 #37
+2026/03/15-20:09:49.585 fbb5 Level-0 table #43: started
+2026/03/15-20:09:49.593 fbb5 Level-0 table #43: 56539 bytes OK
+2026/03/15-20:09:49.602 fbb5 Delete type=0 #41
+2026/03/15-20:09:49.603 fbb5 Compacting 4@0 + 2@1 files
+2026/03/15-20:09:49.697 fbb5 Generated table #44@0: 30 keys, 4700395 bytes
+2026/03/15-20:09:49.703 fbb5 Generated table #45@0: 65 keys, 55384 bytes
+2026/03/15-20:09:49.703 fbb5 Compacted 4@0 + 2@1 files => 4755779 bytes
+2026/03/15-20:09:49.712 fbb5 compacted to: files[ 0 2 0 0 0 0 0 ]
+2026/03/15-20:09:49.712 fbb5 Delete type=2 #34
+2026/03/15-20:09:49.712 fbb5 Delete type=2 #40
+2026/03/15-20:09:49.712 fbb5 Delete type=2 #38
+2026/03/15-20:09:49.712 fbb5 Delete type=2 #36
+2026/03/15-20:09:49.712 fbb5 Delete type=2 #43
+2026/03/15-20:09:49.712 fbb5 Delete type=2 #33
+2026/03/15-20:14:49.585 fbb5 Level-0 table #47: started
+2026/03/15-20:14:49.594 fbb5 Level-0 table #47: 46093 bytes OK
+2026/03/15-20:14:49.604 fbb5 Delete type=0 #42

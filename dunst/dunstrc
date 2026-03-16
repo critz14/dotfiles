@@ -1,0 +1,42 @@
+[global]
+font = JetBrainsMono Nerd Font 10
+frame_width = 2
+frame_color = "#FFFFFFAA"
+separator_height = 0
+
+padding = 12
+horizontal_padding = 12
+corner_radius = 12
+
+transparency = 10
+idle_threshold = 120
+
+background = "#1E1E1EAA"
+foreground = "#FFFFFFEE"
+
+icon_theme = Papirus-Dark
+enable_recursive_icon_lookup = true
+
+format = "%s\n%b"
+
+alignment = left
+vertical_alignment = center
+
+show_indicators = no
+word_wrap = yes
+ignore_newline = no
+
+[urgency_low]
+background = "#1E1E1EAA"
+foreground = "#FFFFFFCC"
+frame_color = "#FFFFFF33"
+
+[urgency_normal]
+background = "#1E1E1EAA"
+foreground = "#FFFFFFEE"
+frame_color = "#FFFFFFAA"
+
+[urgency_critical]
+background = "#FF5555CC"
+foreground = "#FFFFFF"
+frame_color = "#FF5555"

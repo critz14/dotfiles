@@ -1,0 +1,36 @@
+2026-03-15 21:47:45.003 [info] Getting Manifest... ms-python.python
+2026-03-15 21:47:45.460 [info] Installing extension: ms-python.python {"isMachineScoped":false,"installPreReleaseVersion":false,"pinned":false,"profileLocation":{"$mid":1,"external":"vscode-userdata:/home/critz/.vscode-oss/extensions/extensions.json","path":"/home/critz/.vscode-oss/extensions/extensions.json","scheme":"vscode-userdata"},"isApplicationScoped":false,"productVersion":{"version":"1.111.0","date":"2026-03-06T23:06:10Z"}}
+2026-03-15 21:47:45.855 [info] Getting Manifest... ms-python.vscode-python-envs
+2026-03-15 21:47:46.003 [info] Getting Manifest... ms-python.debugpy
+2026-03-15 21:47:46.152 [info] Installing extension: ms-python.vscode-python-envs {"isMachineScoped":false,"installPreReleaseVersion":false,"pinned":false,"profileLocation":{"$mid":1,"external":"vscode-userdata:/home/critz/.vscode-oss/extensions/extensions.json","path":"/home/critz/.vscode-oss/extensions/extensions.json","scheme":"vscode-userdata"},"isApplicationScoped":false,"productVersion":{"version":"1.111.0","date":"2026-03-06T23:06:10Z"},"installGivenVersion":false,"context":{"dependecyOrPackExtensionInstall":true}}
+2026-03-15 21:47:46.152 [info] Installing extension: ms-python.debugpy {"isMachineScoped":false,"installPreReleaseVersion":false,"pinned":false,"profileLocation":{"$mid":1,"external":"vscode-userdata:/home/critz/.vscode-oss/extensions/extensions.json","path":"/home/critz/.vscode-oss/extensions/extensions.json","scheme":"vscode-userdata"},"isApplicationScoped":false,"productVersion":{"version":"1.111.0","date":"2026-03-06T23:06:10Z"},"installGivenVersion":false,"context":{"dependecyOrPackExtensionInstall":true}}
+2026-03-15 21:47:48.352 [info] Extension signature verification result for ms-python.vscode-python-envs: Success. Executed: true. Duration: 859ms.
+2026-03-15 21:47:48.418 [info] Extracted extension to file:///home/critz/.vscode-oss/extensions/ms-python.vscode-python-envs-1.22.0-universal: ms-python.vscode-python-envs
+2026-03-15 21:47:48.429 [info] Renamed to /home/critz/.vscode-oss/extensions/ms-python.vscode-python-envs-1.22.0-universal
+2026-03-15 21:47:48.454 [info] Extension signature verification result for ms-python.debugpy: Success. Executed: true. Duration: 665ms.
+2026-03-15 21:47:48.525 [info] Extension signature verification result for ms-python.python: Success. Executed: true. Duration: 781ms.
+2026-03-15 21:47:48.891 [info] Extracted extension to file:///home/critz/.vscode-oss/extensions/ms-python.debugpy-2025.18.0-linux-x64: ms-python.debugpy
+2026-03-15 21:47:48.914 [info] Renamed to /home/critz/.vscode-oss/extensions/ms-python.debugpy-2025.18.0-linux-x64
+2026-03-15 21:47:49.612 [info] Extracted extension to file:///home/critz/.vscode-oss/extensions/ms-python.python-2026.4.0-universal: ms-python.python
+2026-03-15 21:47:49.678 [info] Renamed to /home/critz/.vscode-oss/extensions/ms-python.python-2026.4.0-universal
+2026-03-15 21:47:49.700 [info] Extension installed successfully: ms-python.vscode-python-envs vscode-userdata:/home/critz/.vscode-oss/extensions/extensions.json
+2026-03-15 21:47:49.700 [info] Extension installed successfully: ms-python.debugpy vscode-userdata:/home/critz/.vscode-oss/extensions/extensions.json
+2026-03-15 21:47:49.700 [info] Extension installed successfully: ms-python.python vscode-userdata:/home/critz/.vscode-oss/extensions/extensions.json
+2026-03-15 21:48:18.759 [info] Getting Manifest... ms-vscode.cpptools-themes
+2026-03-15 21:48:18.934 [info] Installing extension: ms-vscode.cpptools-themes {"isMachineScoped":false,"installPreReleaseVersion":false,"pinned":false,"profileLocation":{"$mid":1,"external":"vscode-userdata:/home/critz/.vscode-oss/extensions/extensions.json","path":"/home/critz/.vscode-oss/extensions/extensions.json","scheme":"vscode-userdata"},"isApplicationScoped":false,"productVersion":{"version":"1.111.0","date":"2026-03-06T23:06:10Z"}}
+2026-03-15 21:48:19.902 [info] Extension signature verification result for ms-vscode.cpptools-themes: Success. Executed: true. Duration: 530ms.
+2026-03-15 21:48:19.915 [info] Extracted extension to file:///home/critz/.vscode-oss/extensions/ms-vscode.cpptools-themes-2.0.0-universal: ms-vscode.cpptools-themes
+2026-03-15 21:48:19.923 [info] Renamed to /home/critz/.vscode-oss/extensions/ms-vscode.cpptools-themes-2.0.0-universal
+2026-03-15 21:48:19.942 [info] Extension installed successfully: ms-vscode.cpptools-themes vscode-userdata:/home/critz/.vscode-oss/extensions/extensions.json
+2026-03-15 21:56:52.319 [info] Getting Manifest... llvm-vs-code-extensions.vscode-clangd
+2026-03-15 21:56:52.711 [info] Installing extension: llvm-vs-code-extensions.vscode-clangd {"isMachineScoped":false,"installPreReleaseVersion":false,"pinned":false,"profileLocation":{"$mid":1,"external":"vscode-userdata:/home/critz/.vscode-oss/extensions/extensions.json","path":"/home/critz/.vscode-oss/extensions/extensions.json","scheme":"vscode-userdata"},"isApplicationScoped":false,"productVersion":{"version":"1.111.0","date":"2026-03-06T23:06:10Z"}}
+2026-03-15 21:56:53.708 [info] Extension signature verification result for llvm-vs-code-extensions.vscode-clangd: Success. Executed: true. Duration: 581ms.
+2026-03-15 21:56:53.727 [info] Extracted extension to file:///home/critz/.vscode-oss/extensions/llvm-vs-code-extensions.vscode-clangd-0.4.0-universal: llvm-vs-code-extensions.vscode-clangd
+2026-03-15 21:56:53.735 [info] Renamed to /home/critz/.vscode-oss/extensions/llvm-vs-code-extensions.vscode-clangd-0.4.0-universal
+2026-03-15 21:56:53.750 [info] Extension installed successfully: llvm-vs-code-extensions.vscode-clangd vscode-userdata:/home/critz/.vscode-oss/extensions/extensions.json
+2026-03-15 22:07:52.868 [info] Getting Manifest... kylinideteam.cppdebug
+2026-03-15 22:07:53.354 [info] Installing extension: kylinideteam.cppdebug {"isMachineScoped":false,"installPreReleaseVersion":false,"pinned":false,"profileLocation":{"$mid":1,"external":"vscode-userdata:/home/critz/.vscode-oss/extensions/extensions.json","path":"/home/critz/.vscode-oss/extensions/extensions.json","scheme":"vscode-userdata"},"isApplicationScoped":false,"productVersion":{"version":"1.111.0","date":"2026-03-06T23:06:10Z"}}
+2026-03-15 22:07:57.725 [info] Extension signature verification result for kylinideteam.cppdebug: Success. Executed: true. Duration: 738ms.
+2026-03-15 22:07:58.504 [info] Extracted extension to file:///home/critz/.vscode-oss/extensions/kylinideteam.cppdebug-0.2.0-linux-x64: kylinideteam.cppdebug
+2026-03-15 22:07:58.518 [info] Renamed to /home/critz/.vscode-oss/extensions/kylinideteam.cppdebug-0.2.0-linux-x64
+2026-03-15 22:07:58.547 [info] Extension installed successfully: kylinideteam.cppdebug vscode-userdata:/home/critz/.vscode-oss/extensions/extensions.json

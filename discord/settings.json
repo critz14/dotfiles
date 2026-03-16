@@ -1,0 +1,15 @@
+{
+  "openH264Enabled": true,
+  "BACKGROUND_COLOR": "#121214",
+  "offloadAdmControls": true,
+  "enableLibOpenH264Electron": false,
+  "chromiumSwitches": {},
+  "IS_MAXIMIZED": false,
+  "IS_MINIMIZED": false,
+  "WINDOW_BOUNDS": {
+    "x": 967,
+    "y": 10,
+    "width": 943,
+    "height": 1060
+  }
+}

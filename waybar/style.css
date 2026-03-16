@@ -1,0 +1,41 @@
+* {
+    font-family: "JetBrainsMono Nerd Font", "FiraCode Nerd Font", monospace;
+    font-size: 13px;
+    color: #e5e5e5;
+}
+
+window#waybar {
+    background: #111111;
+    border-bottom: 2px solid #222222;
+}
+
+#workspaces button {
+    padding: 0 8px;
+    color: #888;
+}
+
+#workspaces button.active {
+    color: #ffffff;
+    background: #333333;
+    border-radius: 6px;
+}
+
+#clock,
+#network,
+#pulseaudio,
+#battery,
+#tray,
+#window {
+    padding: 0 10px;
+    margin: 0 4px;
+    background: #1a1a1a;
+    border-radius: 6px;
+}
+
+#battery.warning {
+    color: #ffcc00;
+}
+
+#battery.critical {
+    color: #ff4444;
+}

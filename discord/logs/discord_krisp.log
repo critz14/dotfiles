@@ -1,0 +1,73 @@
+[2026-Mar-15 18:28:01.363 +00:00][ 1187: 1187][info ] Logging initialized
+[2026-Mar-15 18:28:01.363 +00:00][ 1187: 1187][info ] Initializing krisp SDK...
+[2026-Mar-15 18:28:01.363 +00:00][ 1187: 1187][info ] DoKrispInitialize
+[2026-Mar-15 18:28:01.657 +00:00][ 1187: 1187][info ] LoadDynamicKrisp
+[2026-Mar-15 18:28:01.657 +00:00][ 1187: 1187][info ] Did not find KRISP_DYLIB_PATH, skipping dynamic loading
+[2026-Mar-15 18:28:01.657 +00:00][ 1187: 1187][info ] Initializing Krisp SDK in PID 1187, addr 0x7f3b2416d120
+[2026-Mar-15 18:28:01.657 +00:00][ 1187: 1187][info ] Initialized Krisp SDK successfully
+[2026-Mar-15 18:28:01.657 +00:00][ 1187: 1187][info ] Krisp SDK initialized
+[2026-Mar-15 18:28:42.899 +00:00][ 1187: 1213][info ] KrispNCSetup: sampleRate = 48000, duration = 10
+[2026-Mar-15 18:28:42.899 +00:00][ 1187: 1213][info ] Setting Krisp model: full_NC
+[2026-Mar-15 18:28:50.846 +00:00][ 1187: 1213][info ] KrispVADSetup: sampleRate = 48000, duration = 10
+[2026-Mar-15 18:29:04.286 +00:00][ 1187: 1213][info ] KrispVADSetup: sampleRate = 48000, duration = 10
+[2026-Mar-15 18:29:06.343 +00:00][ 1187: 1201][info ] KrispVADReset
+[2026-Mar-15 18:31:31.996 +00:00][ 2618: 2618][info ] Logging initialized
+[2026-Mar-15 18:31:31.996 +00:00][ 2618: 2618][info ] Initializing krisp SDK...
+[2026-Mar-15 18:31:31.996 +00:00][ 2618: 2618][info ] DoKrispInitialize
+[2026-Mar-15 18:31:32.289 +00:00][ 2618: 2618][info ] LoadDynamicKrisp
+[2026-Mar-15 18:31:32.289 +00:00][ 2618: 2618][info ] Did not find KRISP_DYLIB_PATH, skipping dynamic loading
+[2026-Mar-15 18:31:32.289 +00:00][ 2618: 2618][info ] Initializing Krisp SDK in PID 2618, addr 0x7fa9fb06d120
+[2026-Mar-15 18:31:32.290 +00:00][ 2618: 2618][info ] Initialized Krisp SDK successfully
+[2026-Mar-15 18:31:32.290 +00:00][ 2618: 2618][info ] Krisp SDK initialized
+[2026-Mar-15 18:31:37.456 +00:00][ 2618: 2646][info ] KrispNCSetup: sampleRate = 48000, duration = 10
+[2026-Mar-15 18:31:37.456 +00:00][ 2618: 2646][info ] Setting Krisp model: full_NC
+[2026-Mar-15 18:31:37.517 +00:00][ 2618: 2646][info ] KrispVADSetup: sampleRate = 48000, duration = 10
+[2026-Mar-15 19:10:40.431 +00:00][ 8484: 8484][info ] Logging initialized
+[2026-Mar-15 19:10:40.431 +00:00][ 8484: 8484][info ] Initializing krisp SDK...
+[2026-Mar-15 19:10:40.431 +00:00][ 8484: 8484][info ] DoKrispInitialize
+[2026-Mar-15 19:10:40.723 +00:00][ 8484: 8484][info ] LoadDynamicKrisp
+[2026-Mar-15 19:10:40.723 +00:00][ 8484: 8484][info ] Did not find KRISP_DYLIB_PATH, skipping dynamic loading
+[2026-Mar-15 19:10:40.723 +00:00][ 8484: 8484][info ] Initializing Krisp SDK in PID 8484, addr 0x7f6b6bf6d120
+[2026-Mar-15 19:10:40.724 +00:00][ 8484: 8484][info ] Initialized Krisp SDK successfully
+[2026-Mar-15 19:10:40.724 +00:00][ 8484: 8484][info ] Krisp SDK initialized
+[2026-Mar-15 19:10:55.477 +00:00][ 8484: 8510][info ] KrispNCSetup: sampleRate = 8000, duration = 10
+[2026-Mar-15 19:10:55.477 +00:00][ 8484: 8510][info ] Setting Krisp model: small_NC_8k
+[2026-Mar-15 19:10:55.563 +00:00][ 8484: 8510][info ] KrispNCReset
+[2026-Mar-15 19:10:55.563 +00:00][ 8484: 8510][info ] KrispNCSetup: sampleRate = 48000, duration = 10
+[2026-Mar-15 19:10:55.563 +00:00][ 8484: 8510][info ] Setting Krisp model: full_NC
+[2026-Mar-15 19:10:55.596 +00:00][ 8484: 8510][info ] KrispVADSetup: sampleRate = 48000, duration = 10
+[2026-Mar-15 19:41:25.661 +00:00][40035:40035][info ] Logging initialized
+[2026-Mar-15 19:41:25.661 +00:00][40035:40035][info ] Initializing krisp SDK...
+[2026-Mar-15 19:41:25.661 +00:00][40035:40035][info ] DoKrispInitialize
+[2026-Mar-15 19:41:25.953 +00:00][40035:40035][info ] LoadDynamicKrisp
+[2026-Mar-15 19:41:25.953 +00:00][40035:40035][info ] Did not find KRISP_DYLIB_PATH, skipping dynamic loading
+[2026-Mar-15 19:41:25.953 +00:00][40035:40035][info ] Initializing Krisp SDK in PID 40035, addr 0x7fcd36f7d120
+[2026-Mar-15 19:41:25.953 +00:00][40035:40035][info ] Initialized Krisp SDK successfully
+[2026-Mar-15 19:41:25.953 +00:00][40035:40035][info ] Krisp SDK initialized
+[2026-Mar-15 19:41:33.737 +00:00][40035:40062][info ] KrispNCSetup: sampleRate = 48000, duration = 10
+[2026-Mar-15 19:41:33.737 +00:00][40035:40062][info ] Setting Krisp model: full_NC
+[2026-Mar-15 19:41:33.771 +00:00][40035:40062][info ] KrispVADSetup: sampleRate = 48000, duration = 10
+[2026-Mar-15 20:07:51.025 +00:00][64565:64565][info ] Logging initialized
+[2026-Mar-15 20:07:51.025 +00:00][64565:64565][info ] Initializing krisp SDK...
+[2026-Mar-15 20:07:51.025 +00:00][64565:64565][info ] DoKrispInitialize
+[2026-Mar-15 20:07:51.317 +00:00][64565:64565][info ] LoadDynamicKrisp
+[2026-Mar-15 20:07:51.317 +00:00][64565:64565][info ] Did not find KRISP_DYLIB_PATH, skipping dynamic loading
+[2026-Mar-15 20:07:51.317 +00:00][64565:64565][info ] Initializing Krisp SDK in PID 64565, addr 0x7f463306d120
+[2026-Mar-15 20:07:51.317 +00:00][64565:64565][info ] Initialized Krisp SDK successfully
+[2026-Mar-15 20:07:51.317 +00:00][64565:64565][info ] Krisp SDK initialized
+[2026-Mar-15 20:07:57.689 +00:00][64565:64591][info ] KrispNCSetup: sampleRate = 48000, duration = 10
+[2026-Mar-15 20:07:57.689 +00:00][64565:64591][info ] Setting Krisp model: full_NC
+[2026-Mar-15 20:07:57.720 +00:00][64565:64591][info ] KrispVADSetup: sampleRate = 48000, duration = 10
+[2026-Mar-15 20:21:44.995 +00:00][71801:71801][info ] Logging initialized
+[2026-Mar-15 20:21:44.995 +00:00][71801:71801][info ] Initializing krisp SDK...
+[2026-Mar-15 20:21:44.995 +00:00][71801:71801][info ] DoKrispInitialize
+[2026-Mar-15 20:21:45.286 +00:00][71801:71801][info ] LoadDynamicKrisp
+[2026-Mar-15 20:21:45.286 +00:00][71801:71801][info ] Did not find KRISP_DYLIB_PATH, skipping dynamic loading
+[2026-Mar-15 20:21:45.286 +00:00][71801:71801][info ] Initializing Krisp SDK in PID 71801, addr 0x7f5c4cd7d120
+[2026-Mar-15 20:21:45.287 +00:00][71801:71801][info ] Initialized Krisp SDK successfully
+[2026-Mar-15 20:21:45.287 +00:00][71801:71801][info ] Krisp SDK initialized
+[2026-Mar-15 20:21:54.248 +00:00][71801:71922][info ] KrispNCSetup: sampleRate = 48000, duration = 10
+[2026-Mar-15 20:21:54.248 +00:00][71801:71922][info ] Setting Krisp model: full_NC
+[2026-Mar-15 20:21:54.283 +00:00][71801:71922][info ] KrispVADSetup: sampleRate = 48000, duration = 10
+[2026-Mar-15 22:14:54.123 +00:00][71801:71910][info ] KrispVADReset
+[2026-Mar-15 22:14:54.731 +00:00][71801:71922][info ] KrispVADSetup: sampleRate = 48000, duration = 10

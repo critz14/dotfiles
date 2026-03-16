@@ -1,0 +1,92 @@
+3/15/2026, 6:27:45 PM UTC 0: 
+
+----------------------------------------------
+3/15/2026, 6:27:45 PM UTC 1: Discord starting: {"releaseChannel":"stable","version":"0.0.128"}, modulepath: /home/critz/.config/discord/0.0.128/modules
+3/15/2026, 6:27:45 PM UTC 2: ✅ webContents.created web1 ""
+3/15/2026, 6:27:45 PM UTC 3: ✅ window.created win1 "discord"
+3/15/2026, 6:27:45 PM UTC 4: ✅ webContents.did-finish-load web1
+3/15/2026, 6:27:54 PM UTC 5: ✅ webContents.created web2 ""
+3/15/2026, 6:27:54 PM UTC 6: ✅ window.created win2 "Discord"
+3/15/2026, 6:27:55 PM UTC 7: ✅ webContents.did-finish-load web2
+3/15/2026, 6:27:56 PM UTC 8: window.close win1
+3/15/2026, 6:27:56 PM UTC 9: webContents.destroyed web1
+3/15/2026, 6:27:56 PM UTC 10: window.closed win1
+3/15/2026, 6:31:28 PM UTC 0: 
+
+----------------------------------------------
+3/15/2026, 6:31:28 PM UTC 1: Discord starting: {"releaseChannel":"stable","version":"0.0.128"}, modulepath: /home/critz/.config/discord/0.0.128/modules
+3/15/2026, 6:31:29 PM UTC 2: ✅ webContents.created web1 ""
+3/15/2026, 6:31:29 PM UTC 3: ✅ window.created win1 "discord"
+3/15/2026, 6:31:29 PM UTC 4: ✅ webContents.did-finish-load web1
+3/15/2026, 6:31:29 PM UTC 5: ✅ webContents.created web2 ""
+3/15/2026, 6:31:29 PM UTC 6: ✅ window.created win2 "Discord"
+3/15/2026, 6:31:30 PM UTC 7: ✅ webContents.did-finish-load web2
+3/15/2026, 6:31:32 PM UTC 8: window.close win1
+3/15/2026, 6:31:32 PM UTC 9: webContents.destroyed web1
+3/15/2026, 6:31:32 PM UTC 10: window.closed win1
+3/15/2026, 7:10:38 PM UTC 0: 
+
+----------------------------------------------
+3/15/2026, 7:10:38 PM UTC 1: Discord starting: {"releaseChannel":"stable","version":"0.0.128"}, modulepath: /home/critz/.config/discord/0.0.128/modules
+3/15/2026, 7:10:38 PM UTC 2: ✅ webContents.created web1 ""
+3/15/2026, 7:10:38 PM UTC 3: ✅ window.created win1 "discord"
+3/15/2026, 7:10:38 PM UTC 4: ✅ webContents.did-finish-load web1
+3/15/2026, 7:10:38 PM UTC 5: ✅ webContents.created web2 ""
+3/15/2026, 7:10:38 PM UTC 6: ✅ window.created win2 "Discord"
+3/15/2026, 7:10:39 PM UTC 7: ✅ webContents.did-finish-load web2
+3/15/2026, 7:10:40 PM UTC 8: window.close win1
+3/15/2026, 7:10:40 PM UTC 9: webContents.destroyed web1
+3/15/2026, 7:10:40 PM UTC 10: window.closed win1
+3/15/2026, 7:41:23 PM UTC 0: 
+
+----------------------------------------------
+3/15/2026, 7:41:23 PM UTC 1: Discord starting: {"releaseChannel":"stable","version":"0.0.128"}, modulepath: /home/critz/.config/discord/0.0.128/modules
+3/15/2026, 7:41:23 PM UTC 2: ✅ webContents.created web1 ""
+3/15/2026, 7:41:23 PM UTC 3: ✅ window.created win1 "discord"
+3/15/2026, 7:41:23 PM UTC 4: ✅ webContents.did-finish-load web1
+3/15/2026, 7:41:24 PM UTC 5: ✅ webContents.created web2 ""
+3/15/2026, 7:41:24 PM UTC 6: ✅ window.created win2 "Discord"
+3/15/2026, 7:41:24 PM UTC 7: ✅ webContents.did-finish-load web2
+3/15/2026, 7:41:25 PM UTC 8: window.close win1
+3/15/2026, 7:41:25 PM UTC 9: webContents.destroyed web1
+3/15/2026, 7:41:25 PM UTC 10: window.closed win1
+3/15/2026, 8:07:49 PM UTC 0: 
+
+----------------------------------------------
+3/15/2026, 8:07:49 PM UTC 1: Discord starting: {"releaseChannel":"stable","version":"0.0.128"}, modulepath: /home/critz/.config/discord/0.0.128/modules
+3/15/2026, 8:07:49 PM UTC 2: ✅ webContents.created web1 ""
+3/15/2026, 8:07:49 PM UTC 3: ✅ window.created win1 "discord"
+3/15/2026, 8:07:49 PM UTC 4: ✅ webContents.did-finish-load web1
+3/15/2026, 8:07:49 PM UTC 5: ✅ webContents.created web2 ""
+3/15/2026, 8:07:49 PM UTC 6: ✅ window.created win2 "Discord"
+3/15/2026, 8:07:50 PM UTC 7: ✅ webContents.did-finish-load web2
+3/15/2026, 8:07:51 PM UTC 8: window.close win1
+3/15/2026, 8:07:51 PM UTC 9: webContents.destroyed web1
+3/15/2026, 8:07:51 PM UTC 10: window.closed win1
+3/15/2026, 8:21:42 PM UTC 0: 
+
+----------------------------------------------
+3/15/2026, 8:21:42 PM UTC 1: Discord starting: {"releaseChannel":"stable","version":"0.0.128"}, modulepath: /home/critz/.config/discord/0.0.128/modules
+3/15/2026, 8:21:42 PM UTC 2: ✅ webContents.created web1 ""
+3/15/2026, 8:21:42 PM UTC 3: ✅ window.created win1 "discord"
+3/15/2026, 8:21:43 PM UTC 4: ✅ webContents.did-finish-load web1
+3/15/2026, 8:21:43 PM UTC 5: ✅ webContents.created web2 ""
+3/15/2026, 8:21:43 PM UTC 6: ✅ window.created win2 "Discord"
+3/15/2026, 8:21:44 PM UTC 7: ✅ webContents.did-finish-load web2
+3/15/2026, 8:21:45 PM UTC 8: window.close win1
+3/15/2026, 8:21:45 PM UTC 9: webContents.destroyed web1
+3/15/2026, 8:21:45 PM UTC 10: window.closed win1
+3/15/2026, 11:36:38 PM UTC 11: ✅ webContents.created web3 ""
+3/15/2026, 11:36:38 PM UTC 12: ✅ window.created win3 "Discord Popout"
+3/15/2026, 11:36:38 PM UTC 13: ✅ webContents.did-finish-load web3
+3/15/2026, 11:55:51 PM UTC 14: window.close win3
+3/15/2026, 11:55:51 PM UTC 15: window.close win3
+3/15/2026, 11:55:52 PM UTC 16: webContents.destroyed web3
+3/15/2026, 11:55:52 PM UTC 17: window.closed win3
+3/16/2026, 12:22:10 AM UTC 18: ✅ webContents.created web4 ""
+3/16/2026, 12:22:10 AM UTC 19: ✅ window.created win4 "Discord Popout"
+3/16/2026, 12:22:11 AM UTC 20: ✅ webContents.did-finish-load web4
+3/16/2026, 12:31:14 AM UTC 21: window.close win4
+3/16/2026, 12:31:14 AM UTC 22: window.close win4
+3/16/2026, 12:31:16 AM UTC 23: webContents.destroyed web4
+3/16/2026, 12:31:16 AM UTC 24: window.closed win4

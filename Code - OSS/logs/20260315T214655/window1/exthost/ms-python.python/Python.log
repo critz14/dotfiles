@@ -1,0 +1,127 @@
+2026-03-15 21:47:50.204 [error] Unable to check if shell integration is active [Error: Extension 'ms-python.python' CANNOT use API proposal: terminalDataWriteEvent.
+Its package.json#enabledApiProposals-property declares:  but NOT terminalDataWriteEvent.
+ The missing proposal MUST be added and you must start in extension development mode or use the following command line switch: --enable-proposed-api ms-python.python
+	at A (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:486:32712)
+	at a.onDidWriteTerminalData (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:608:139591)
+	at new m (/home/critz/.vscode-oss/extensions/ms-python.python-2026.4.0-universal/out/client/extension.js:2:919566)
+	at ce (/home/critz/.vscode-oss/extensions/ms-python.python-2026.4.0-universal/out/client/extension.js:2:1761898)
+	at /home/critz/.vscode-oss/extensions/ms-python.python-2026.4.0-universal/out/client/extension.js:2:1765421
+	at /home/critz/.vscode-oss/extensions/ms-python.python-2026.4.0-universal/out/client/extension.js:2:1765449
+	at he (/home/critz/.vscode-oss/extensions/ms-python.python-2026.4.0-universal/out/client/extension.js:2:1765514)
+	at /home/critz/.vscode-oss/extensions/ms-python.python-2026.4.0-universal/out/client/extension.js:2:1765993
+	at fe (/home/critz/.vscode-oss/extensions/ms-python.python-2026.4.0-universal/out/client/extension.js:2:1765935)
+	at ve (/home/critz/.vscode-oss/extensions/ms-python.python-2026.4.0-universal/out/client/extension.js:2:1765969)
+	at /home/critz/.vscode-oss/extensions/ms-python.python-2026.4.0-universal/out/client/extension.js:2:1763216
+	at e.reduce.constructorInjections (/home/critz/.vscode-oss/extensions/ms-python.python-2026.4.0-universal/out/client/extension.js:2:1764820)
+	at Array.reduce (<anonymous>)
+	at /home/critz/.vscode-oss/extensions/ms-python.python-2026.4.0-universal/out/client/extension.js:2:1764793
+	at /home/critz/.vscode-oss/extensions/ms-python.python-2026.4.0-universal/out/client/extension.js:2:1765073
+	at /home/critz/.vscode-oss/extensions/ms-python.python-2026.4.0-universal/out/client/extension.js:2:1765449
+	at he (/home/critz/.vscode-oss/extensions/ms-python.python-2026.4.0-universal/out/client/extension.js:2:1765514)
+	at /home/critz/.vscode-oss/extensions/ms-python.python-2026.4.0-universal/out/client/extension.js:2:1765993
+	at fe (/home/critz/.vscode-oss/extensions/ms-python.python-2026.4.0-universal/out/client/extension.js:2:1765935)
+	at ve (/home/critz/.vscode-oss/extensions/ms-python.python-2026.4.0-universal/out/client/extension.js:2:1765969)
+	at /home/critz/.vscode-oss/extensions/ms-python.python-2026.4.0-universal/out/client/extension.js:2:1763216
+	at /home/critz/.vscode-oss/extensions/ms-python.python-2026.4.0-universal/out/client/extension.js:2:1792781
+	at /home/critz/.vscode-oss/extensions/ms-python.python-2026.4.0-universal/out/client/extension.js:2:1792802
+	at e._get (/home/critz/.vscode-oss/extensions/ms-python.python-2026.4.0-universal/out/client/extension.js:2:1791816)
+	at e._getButThrowIfAsync (/home/critz/.vscode-oss/extensions/ms-python.python-2026.4.0-universal/out/client/extension.js:2:1791876)
+	at e.get (/home/critz/.vscode-oss/extensions/ms-python.python-2026.4.0-universal/out/client/extension.js:2:1787607)
+	at e.dynamicValue (/home/critz/.vscode-oss/extensions/ms-python.python-2026.4.0-universal/out/client/extension.js:2:1777402)
+	at /home/critz/.vscode-oss/extensions/ms-python.python-2026.4.0-universal/out/client/extension.js:2:1763599
+	at de (/home/critz/.vscode-oss/extensions/ms-python.python-2026.4.0-universal/out/client/extension.js:2:1763855)
+	at he (/home/critz/.vscode-oss/extensions/ms-python.python-2026.4.0-universal/out/client/extension.js:2:1765563)
+	at /home/critz/.vscode-oss/extensions/ms-python.python-2026.4.0-universal/out/client/extension.js:2:1765993
+	at fe (/home/critz/.vscode-oss/extensions/ms-python.python-2026.4.0-universal/out/client/extension.js:2:1765935)
+	at ve (/home/critz/.vscode-oss/extensions/ms-python.python-2026.4.0-universal/out/client/extension.js:2:1765969)
+	at /home/critz/.vscode-oss/extensions/ms-python.python-2026.4.0-universal/out/client/extension.js:2:1763216
+	at /home/critz/.vscode-oss/extensions/ms-python.python-2026.4.0-universal/out/client/extension.js:2:1763151
+	at Array.map (<anonymous>)
+	at /home/critz/.vscode-oss/extensions/ms-python.python-2026.4.0-universal/out/client/extension.js:2:1763123
+	at e.reduce.constructorInjections (/home/critz/.vscode-oss/extensions/ms-python.python-2026.4.0-universal/out/client/extension.js:2:1764820)
+	at Array.reduce (<anonymous>)
+	at /home/critz/.vscode-oss/extensions/ms-python.python-2026.4.0-universal/out/client/extension.js:2:1764793
+	at /home/critz/.vscode-oss/extensions/ms-python.python-2026.4.0-universal/out/client/extension.js:2:1765073
+	at /home/critz/.vscode-oss/extensions/ms-python.python-2026.4.0-universal/out/client/extension.js:2:1765449
+	at he (/home/critz/.vscode-oss/extensions/ms-python.python-2026.4.0-universal/out/client/extension.js:2:1765514)
+	at /home/critz/.vscode-oss/extensions/ms-python.python-2026.4.0-universal/out/client/extension.js:2:1765993
+	at fe (/home/critz/.vscode-oss/extensions/ms-python.python-2026.4.0-universal/out/client/extension.js:2:1765935)
+	at ve (/home/critz/.vscode-oss/extensions/ms-python.python-2026.4.0-universal/out/client/extension.js:2:1765969)
+	at /home/critz/.vscode-oss/extensions/ms-python.python-2026.4.0-universal/out/client/extension.js:2:1763216
+	at /home/critz/.vscode-oss/extensions/ms-python.python-2026.4.0-universal/out/client/extension.js:2:1792781
+	at /home/critz/.vscode-oss/extensions/ms-python.python-2026.4.0-universal/out/client/extension.js:2:1792802
+	at e._get (/home/critz/.vscode-oss/extensions/ms-python.python-2026.4.0-universal/out/client/extension.js:2:1791816)
+	at e._getButThrowIfAsync (/home/critz/.vscode-oss/extensions/ms-python.python-2026.4.0-universal/out/client/extension.js:2:1791876)
+	at e.get (/home/critz/.vscode-oss/extensions/ms-python.python-2026.4.0-universal/out/client/extension.js:2:1787607)
+	at a.get (/home/critz/.vscode-oss/extensions/ms-python.python-2026.4.0-universal/out/client/extension.js:2:571746)
+	at /home/critz/.vscode-oss/extensions/ms-python.python-2026.4.0-universal/out/client/extension.js:2:481935
+	at async t.activateComponents (/home/critz/.vscode-oss/extensions/ms-python.python-2026.4.0-universal/out/client/extension.js:2:480242)
+	at async /home/critz/.vscode-oss/extensions/ms-python.python-2026.4.0-universal/out/client/extension.js:2:2731076
+	at async e (/home/critz/.vscode-oss/extensions/ms-python.python-2026.4.0-universal/out/client/extension.js:2:2730532)
+	at async zv._activate (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:494:15965)
+	at async zv._waitForDepsThenActivate (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:494:15907)
+	at async zv._initialize (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:494:15274)]
+2026-03-15 21:47:50.209 [info] Starting Environment refresh
+2026-03-15 21:47:50.209 [info] Searching for interpreters in posix paths locator
+2026-03-15 21:47:50.214 [info] Searching for pyenv environments
+2026-03-15 21:47:50.214 [info] Searching for conda environments
+2026-03-15 21:47:50.214 [info] Searching for global virtual environments
+2026-03-15 21:47:50.214 [info] Searching for custom virtual environments
+2026-03-15 21:47:50.216 [info] pyenv is not installed
+2026-03-15 21:47:50.216 [info] Finished searching for pyenv environments: 7 milliseconds
+2026-03-15 21:47:50.216 [info] Finished searching for custom virtual envs: 6 milliseconds
+2026-03-15 21:47:50.221 [info] > conda info --json
+2026-03-15 21:47:50.228 [info] Finished searching for global virtual envs: 18 milliseconds
+2026-03-15 21:47:50.240 [info] Found: /bin/python --> /bin/python3.14
+2026-03-15 21:47:50.241 [info] Found: /bin/python3 --> /bin/python3.14
+2026-03-15 21:47:50.241 [info] Found: /bin/python3.14 --> /bin/python3.14
+2026-03-15 21:47:50.288 [info] Found: /sbin/python --> /sbin/python3.14
+2026-03-15 21:47:50.288 [info] Found: /sbin/python3 --> /sbin/python3.14
+2026-03-15 21:47:50.288 [info] Found: /sbin/python3.14 --> /sbin/python3.14
+2026-03-15 21:47:50.292 [info] Found: /usr/bin/python --> /usr/bin/python3.14
+2026-03-15 21:47:50.292 [info] Found: /usr/bin/python3 --> /usr/bin/python3.14
+2026-03-15 21:47:50.293 [info] Found: /usr/bin/python3.14 --> /usr/bin/python3.14
+2026-03-15 21:47:50.315 [info] Found: /usr/sbin/python --> /usr/sbin/python3.14
+2026-03-15 21:47:50.315 [info] Found: /usr/sbin/python3 --> /usr/sbin/python3.14
+2026-03-15 21:47:50.315 [info] Found: /usr/sbin/python3.14 --> /usr/sbin/python3.14
+2026-03-15 21:47:50.327 [info] > /bin/python -I ~/.vscode-oss/extensions/ms-python.python-2026.4.0-universal/python_files/get_output_via_markers.py ~/.vscode-oss/extensions/ms-python.python-2026.4.0-universal/python_files/interpreterInfo.py
+2026-03-15 21:47:50.335 [info] > /sbin/python -I ~/.vscode-oss/extensions/ms-python.python-2026.4.0-universal/python_files/get_output_via_markers.py ~/.vscode-oss/extensions/ms-python.python-2026.4.0-universal/python_files/interpreterInfo.py
+2026-03-15 21:47:50.339 [info] Finished searching for interpreters in posix paths locator: 131 milliseconds
+2026-03-15 21:47:50.344 [info] Environments refresh paths discovered (event): 137 milliseconds
+2026-03-15 21:47:50.344 [info] Environments refresh paths discovered: 137 milliseconds
+2026-03-15 21:47:50.357 [info] > /usr/bin/python -I ~/.vscode-oss/extensions/ms-python.python-2026.4.0-universal/python_files/get_output_via_markers.py ~/.vscode-oss/extensions/ms-python.python-2026.4.0-universal/python_files/interpreterInfo.py
+2026-03-15 21:47:50.367 [info] > /usr/sbin/python -I ~/.vscode-oss/extensions/ms-python.python-2026.4.0-universal/python_files/get_output_via_markers.py ~/.vscode-oss/extensions/ms-python.python-2026.4.0-universal/python_files/interpreterInfo.py
+2026-03-15 21:47:50.392 [info] Environments refresh finished (event): 185 milliseconds
+2026-03-15 21:47:50.397 [info] Environment refresh took 189 milliseconds
+2026-03-15 21:47:50.402 [error] [
+  'Failed to activate a workspace, Class name = v, completed in 195ms, has a falsy return value, Arg 1: undefined, Arg 2: {"started":1773611270146}, Return Value: undefined',
+  [Error: Extension 'ms-python.python' CANNOT use API proposal: testObserver.
+  Its package.json#enabledApiProposals-property declares:  but NOT testObserver.
+   The missing proposal MUST be added and you must start in extension development mode or use the following command line switch: --enable-proposed-api ms-python.python
+  	at A (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:486:32712)
+  	at get testResults (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:608:132653)
+  	at x.activate (/home/critz/.vscode-oss/extensions/ms-python.python-2026.4.0-universal/out/client/extension.js:2:954140)
+  	at /home/critz/.vscode-oss/extensions/ms-python.python-2026.4.0-universal/out/client/extension.js:2:2437
+  	at Array.map (<anonymous>)
+  	at v.activateWorkspace (/home/critz/.vscode-oss/extensions/ms-python.python-2026.4.0-universal/out/client/extension.js:2:2428)]
+]
+2026-03-15 21:47:50.402 [error] Failure during activation. [Error: Extension 'ms-python.python' CANNOT use API proposal: testObserver.
+Its package.json#enabledApiProposals-property declares:  but NOT testObserver.
+ The missing proposal MUST be added and you must start in extension development mode or use the following command line switch: --enable-proposed-api ms-python.python
+	at A (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:486:32712)
+	at get testResults (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:608:132653)
+	at x.activate (/home/critz/.vscode-oss/extensions/ms-python.python-2026.4.0-universal/out/client/extension.js:2:954140)
+	at /home/critz/.vscode-oss/extensions/ms-python.python-2026.4.0-universal/out/client/extension.js:2:2437
+	at Array.map (<anonymous>)
+	at v.activateWorkspace (/home/critz/.vscode-oss/extensions/ms-python.python-2026.4.0-universal/out/client/extension.js:2:2428)]
+2026-03-15 21:47:50.402 [error] sendStartupTelemetry() failed. [Error: Extension 'ms-python.python' CANNOT use API proposal: testObserver.
+Its package.json#enabledApiProposals-property declares:  but NOT testObserver.
+ The missing proposal MUST be added and you must start in extension development mode or use the following command line switch: --enable-proposed-api ms-python.python
+	at A (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:486:32712)
+	at get testResults (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:608:132653)
+	at x.activate (/home/critz/.vscode-oss/extensions/ms-python.python-2026.4.0-universal/out/client/extension.js:2:954140)
+	at /home/critz/.vscode-oss/extensions/ms-python.python-2026.4.0-universal/out/client/extension.js:2:2437
+	at Array.map (<anonymous>)
+	at v.activateWorkspace (/home/critz/.vscode-oss/extensions/ms-python.python-2026.4.0-universal/out/client/extension.js:2:2428)]
+2026-03-15 21:47:50.402 [info] Python interpreter path: /bin/python
+2026-03-15 21:47:51.223 [info] Starting Jedi language server for default.

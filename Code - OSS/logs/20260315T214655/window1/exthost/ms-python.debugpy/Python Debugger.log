@@ -1,0 +1,13 @@
+2026-03-15 22:07:34.772 [error] sendDebugpySuccessActivationTelemetry() failed. [Error: Extension 'ms-python.debugpy' CANNOT use API proposal: portsAttributes.
+Its package.json#enabledApiProposals-property declares:  but NOT portsAttributes.
+ The missing proposal MUST be added and you must start in extension development mode or use the following command line switch: --enable-proposed-api ms-python.debugpy
+	at A (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:486:32712)
+	at Object.registerPortAttributesProvider (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:608:149778)
+	at t.registerDebugger (/home/critz/.vscode-oss/extensions/ms-python.debugpy-2025.18.0-linux-x64/dist/extension.js:2:871975)
+	at e.activate (/home/critz/.vscode-oss/extensions/ms-python.debugpy-2025.18.0-linux-x64/dist/extension.js:2:1123732)
+	at dd._callActivateOptional (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:498:18588)
+	at dd._callActivate (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:498:18298)
+	at file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:498:16272
+	at async zv._activate (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:494:15965)
+	at async zv._waitForDepsThenActivate (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:494:15907)
+	at async zv._initialize (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:494:15274)]

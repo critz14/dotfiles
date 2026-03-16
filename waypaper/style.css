@@ -1,0 +1,30 @@
+window {
+    background-color: rgba(50, 50, 50, 1);
+}
+
+button {
+    background-color: #3d3a4e;
+    color: #111111;
+}
+
+button:hover {
+    background-image: linear-gradient(
+        82deg,
+        rgba(147, 159, 49, 1),
+        rgba(99, 173, 59, 1)
+    );
+}
+
+button:active {
+    background-color: rgba(99, 88, 238, 1);
+}
+
+.highlighted-button {
+    background-image: none;
+    box-shadow: none;
+    background-color: rgba(255,255,255,0.5);
+}
+
+.highlighted-button>image, .highlighted-button:hover>image {
+    -gtk-icon-effect: highlight;
+}
